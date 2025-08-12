@@ -1,0 +1,176 @@
+.head
+{
+    background-color: chartreuse ;
+    width: 200px ;
+    height: 130px;
+    border-radius: 10pc 10pc 0pc 0pc;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: end;
+    transition: transform 5s ease-in 5s;
+}
+.left-eye,.right-eye
+{margin: 20px;
+    background-color: rgb(236, 236, 231);
+    width: 30px;
+    height: 30px;
+  border-radius: 20px;
+}  
+
+.root{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: end;
+    border: 2px solid black;
+}
+
+.body
+{  
+    
+    
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+}
+.stomach
+{
+    background-color: chartreuse;
+    width: 200px;
+    height: 250px;
+    border-radius: 20px 20px 0px 0px;
+    transition: transform 5s ;
+}
+
+.left-hand,.right-hand{
+    
+    background-color: chartreuse;
+    width: 50px;
+    border-radius: 30px;
+    height: 150px;
+    margin: 5px;
+    transition: transform 5s;
+}
+.leg{
+   
+    display:flex;
+    justify-content: space-evenly;
+}
+.left-leg,.right-leg{
+    background-color: chartreuse;
+    width: 50px;
+    border-radius: 0px 0px 30px 30px;
+    height: 150px;
+    transition: transform 3s;
+    
+}
+
+.root:hover .head{
+   animation: expandwidth 3s infinite;
+}
+.root:hover .stomach{
+    border-radius: 50px 50px 50px 50px;
+   
+   animation: stomach 3s infinite;
+}
+.root:hover .left-hand{
+    animation: left-hand 3s infinite;
+
+}
+.root:hover .right-hand{
+    animation: right-hand 3s infinite;
+
+}
+.root:hover .left-leg{
+    animation: left-leg 3s infinite;
+
+}
+.root:hover .right-leg{
+    animation: right-leg 3s infinite;
+
+}
+@keyframes expandwidth {
+    from{
+        width: 200px;
+    }
+    to {
+        width: 250px;
+    }
+}
+@keyframes left-hand{
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+         transform-origin: top center;
+        transform: rotate(90deg);
+    }
+    100%{
+         transform-origin: top center;
+        transform: rotate(0deg);
+    }
+}
+@keyframes right-hand{
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+         transform-origin: top center;
+        transform: rotate(-90deg);
+    }
+    100%{
+         transform-origin: top center;
+        transform: rotate(0deg);
+    }
+}
+@keyframes left-leg{
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+         transform-origin: top center;
+        transform: rotate(30deg);
+    }
+    100%{
+         transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    
+}
+@keyframes right-leg{
+    0%{
+        transform-origin: top center;
+        transform: rotate(0deg);
+    }
+    50%{
+         transform-origin: top center;
+        transform: rotate(-30deg);
+    }
+    100%{
+         transform-origin: top center;
+        transform: rotate(0deg);
+    }
+}
+@keyframes stomach{
+0%{
+   transform-origin: center;
+   transform: rotate(360deg);
+}
+50%{
+    transform-origin: center;
+    transform: rotate(0deg);
+    
+
+}
+100%{
+    transform-origin: center;
+    transform: rotate(0deg);
+}
+}
